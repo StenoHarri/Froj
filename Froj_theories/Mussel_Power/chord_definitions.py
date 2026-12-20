@@ -1730,14 +1730,20 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in__,
          "theory": ""},
 
-        {"chord": "O",
-         "description": "long u",
-         "spelling": "o",
-         "pronunciation": vowel_category["AOU"],
-         "ambiguity": 1,
-         "orthoscore": 1, #move,
-         "what must come before": ends_in__,
-         "theory": ""},
+        # Commented out because "soothe" could be interpreted as:
+        # S
+        # long u spelt O
+        # silent o
+        # th
+        # SOTH -> soothe
+        #{"chord": "O",
+        # "description": "long u",
+        # "spelling": "o",
+        # "pronunciation": vowel_category["AOU"],
+        # "ambiguity": 1,
+        # "orthoscore": 1, #move,
+        # "what must come before": ends_in__,
+        # "theory": ""},
 
         {"chord": "O",
          "description": "short o",
