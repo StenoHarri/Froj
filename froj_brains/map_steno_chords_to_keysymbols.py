@@ -38,7 +38,7 @@ def add_chord_to_chords(old_chords, new_chord, order_map):
 def add_pronunciation_to_pronunciation(old_pronunciation, new_pronunciation, target):
     criteria = re.compile(f"^{old_pronunciation}{new_pronunciation}")
 
-    target
+    #target
 
     if criteria.match(target):
         return f"{old_pronunciation}{new_pronunciation}"

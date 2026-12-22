@@ -87,7 +87,8 @@ def make_target_pronunciation_into_string(target_list, make_target_pronunciation
         for morpheme in target_list:
             #order doesn't matter, so if suffix is added last, it can go on front anyway
             string = f' {morpheme[1][0]} {string} {"  ".join(morpheme[0])} '
-        return string
+        return ' starting_root ' + string #Still gotta have this, it's the initial blank chord, I admit this is very poor practice
+
 
 
 
