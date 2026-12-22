@@ -43,6 +43,7 @@ AU = re.compile(r'AU$')
 something = re.compile(r'[/\-12345678lLrRAOEUabcdefghxXyY]$')
 chord = re.compile(r'[12345678lLrRAOEUabcdefghxXyY]$')
 initial_slash_or_chord = re.compile(r'(^/|[12345678lLrRAOEUabcdefghxXyY])$')
+initial_slash_or_consonant = re.compile(r'(^/|[12345678lLrRabcdefghxXyY])$')
 initial_slash = re.compile(r'(^/$)')
 
 """
@@ -95,11 +96,11 @@ steno_chords_and_their_meanings = {
 
         {"chord": "",
          "description": "drop silent vowel",
-         "spelling": "[aiuo]",  # merciful, somethingcal, adoration (silent o)
+         "spelling": "(?<![aeiou])[aiuo](?![aeiou])",  # merciful, somethingcal, adoration (silent o)
          "pronunciation": "",
          "ambiguity": 1,
          "orthoscore": 0,
-         "what must come before": initial_slash_or_chord, #kinda risky
+         "what must come before": initial_slash_or_consonant, #kinda risky
          "theory": ""},
 
         {"chord": "",
@@ -185,14 +186,14 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "1l",
-         "description": "long u", #poplar / popular
-         "spelling": "u",
-         "pronunciation": "( suffix )? y  uu ",
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": "Harri?"},
+        #{"chord": "1l",
+        # "description": "long u", #poplar / popular
+        # "spelling": "u",
+        # "pronunciation": "( suffix )? y  uu ",
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": "Harri?"},
 
         {"chord": "1l",
          "description": "long u", #duet
@@ -212,32 +213,32 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "1l",
-         "description": "OE vowel",
-         "spelling": "o",
-         "pronunciation": vowel_category["OE"],
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": "Harri"},
+        #{"chord": "1l",
+        # "description": "OE vowel",
+        # "spelling": "o",
+        # "pronunciation": vowel_category["OE"],
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": "Harri"},
 
-        {"chord": "1l",
-         "description": "u",
-         "spelling": "u",
-         "pronunciation": " \(y uu/w\) ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "1l",
+        # "description": "u",
+        # "spelling": "u",
+        # "pronunciation": " \(y uu/w\) ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "1l",
-         "description": "O",
-         "spelling": "o",
-         "pronunciation": vowel_category["short"],
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": "Harri"},
+        #{"chord": "1l",
+        # "description": "O",
+        # "spelling": "o",
+        # "pronunciation": vowel_category["short"],
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": "Harri"},
     ],
 
 
@@ -263,14 +264,14 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "1R", # connection, context
-         "description": "com optional std",
-         "spelling": "com[std]?",
-         "pronunciation": " k  (@|o|o4)  m ( [std] )",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "1R", # connection, context
+        # "description": "com optional std",
+        # "spelling": "com[std]?",
+        # "pronunciation": " k  (@|o|o4)  m ( [std] )",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
     ],
 
 
@@ -384,23 +385,23 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "2r", # connection, context
-         "description": "con optional std",
-         "spelling": "con[std]?",
-         "pronunciation": " k  (@|o|o4)  n ( [std] )",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "2r", # connection, context
+        # "description": "con optional std",
+        # "spelling": "con[std]?",
+        # "pronunciation": " k  (@|o|o4)  n ( [std] )",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "2r",
-         "description": "im/em",
-         "spelling": "[ie]m",
-         "pronunciation": " (i|e|e0)  m ( root )?",
-         "ambiguity": 2,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "2r",
+        # "description": "im/em",
+        # "spelling": "[ie]m",
+        # "pronunciation": " (i|e|e0)  m ( root )?",
+        # "ambiguity": 2,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
     ],
 
 
@@ -660,23 +661,23 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "5L",
-         "description": "in",
-         "spelling": "inn?e?",
-         "pronunciation": f'{vowel_category["short"]} n ',
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "5L",
+        # "description": "in",
+        # "spelling": "inn?e?",
+        # "pronunciation": f'{vowel_category["short"]} n ',
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "5L",
-         "description": "in",
-         "spelling": "ynn?e?",
-         "pronunciation": f'{vowel_category["short"]} n ',
-         "ambiguity": 1,  # honestly this might be 0
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "5L",
+        # "description": "in",
+        # "spelling": "ynn?e?",
+        # "pronunciation": f'{vowel_category["short"]} n ',
+        # "ambiguity": 1,  # honestly this might be 0
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
     ],
 
@@ -817,77 +818,77 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,  # sphere
          "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "a",
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "a",
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "a(a|ye?|i)",
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 1, # wave > waive
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "a(a|ye?|i)",
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 1, # wave > waive
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a (you British?)",
-         "spelling": "e",
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a (you British?)",
+        # "spelling": "e",
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "ett?e?",
-         "pronunciation": vowel_category["AEU"] + "$",  # ←←← look!!!! how cool!!!!!!   \($w$)/
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "ett?e?",
+        # "pronunciation": vowel_category["AEU"] + "$",  # ←←← look!!!! how cool!!!!!!   \($w$)/
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "ey",
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "ey",
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "ei", #inveigh, weigh
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "ei", #inveigh, weigh
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "long a",
-         "spelling": "ea",
-         "pronunciation": vowel_category["AEU"],
-         "ambiguity": 2,
-         "orthoscore": -1,
-         "what must come before": ends_in_slash,
-         "theory": ""},
+        #{"chord": "AEU",
+        # "description": "long a",
+        # "spelling": "ea",
+        # "pronunciation": vowel_category["AEU"],
+        # "ambiguity": 2,
+        # "orthoscore": -1,
+        # "what must come before": ends_in_slash,
+        # "theory": ""},
 
-        {"chord": "AEU",
-         "description": "suffix long a",
-         "spelling": "a",
-         "pronunciation": f' suffix {vowel_category["AEU"]}',
-         "ambiguity": 3,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""}
+        #{"chord": "AEU",
+        # "description": "suffix long a",
+        # "spelling": "a",
+        # "pronunciation": f' suffix {vowel_category["AEU"]}',
+        # "ambiguity": 3,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""}
     ],
 
 
@@ -1058,14 +1059,14 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "7l", #should be only for initials???
-         "description": "i or e",
-         "spelling": "[ie]",
-         "pronunciation": " (i|e|e0) ( root )?",
-         "ambiguity": 2,
-         "orthoscore": 0,
-         "what must come before": initial_slash,
-         "theory": ""},
+        #{"chord": "7l", #should be only for initials???
+        # "description": "i or e",
+        # "spelling": "[ie]",
+        # "pronunciation": " (i|e|e0) ( root )?",
+        # "ambiguity": 2,
+        # "orthoscore": 0,
+        # "what must come before": initial_slash,
+        # "theory": ""},
     ],
 
 
@@ -1156,32 +1157,32 @@ steno_chords_and_their_meanings = {
 
 
     "8L": [
-        {"chord": "8l",
-         "description": "an",
-         "spelling": "ann?e?",
-         "pronunciation": f'{vowel_category["short"]} n ',
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in__,
-         "theory": "spelling"},
+        #{"chord": "8l",
+        # "description": "an",
+        # "spelling": "ann?e?",
+        # "pronunciation": f'{vowel_category["short"]} n ',
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in__,
+        # "theory": "spelling"},
 
-        {"chord": "8l",
-         "description": "an",
-         "spelling": "ainn?e?", #villain... but not against?
-         "pronunciation": f'{vowel_category["short"]} n ',
-         "ambiguity": 3,
-         "orthoscore": 0,
-         "what must come before": ends_in__,
-         "theory": "spelling"},
+        #{"chord": "8l",
+        # "description": "an",
+        # "spelling": "ainn?e?", #villain... but not against?
+        # "pronunciation": f'{vowel_category["short"]} n ',
+        # "ambiguity": 3,
+        # "orthoscore": 0,
+        # "what must come before": ends_in__,
+        # "theory": "spelling"},
 
-        {"chord": "8l",
-         "description": "an",
-         "spelling": "inn?e?",
-         "pronunciation": f'{vowel_category["EU"]} n ',
-         "ambiguity": 0,
-         "orthoscore": 1, #garbage
-         "what must come before": ends_in__,
-         "theory": "spelling"},
+        #{"chord": "8l",
+        # "description": "an",
+        # "spelling": "inn?e?",
+        # "pronunciation": f'{vowel_category["EU"]} n ',
+        # "ambiguity": 0,
+        # "orthoscore": 1, #garbage
+        # "what must come before": ends_in__,
+        # "theory": "spelling"},
     ],
 
 
@@ -1234,14 +1235,14 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in_slash,
          "theory": ""},
 
-        {"chord": "8R",
-         "description": "shr",
-         "spelling": "shr",
-         "pronunciation": " sh  r ",
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": ends_in_slash,
-         "theory": ""}
+        #{"chord": "8R",
+        # "description": "shr",
+        # "spelling": "shr",
+        # "pronunciation": " sh  r ",
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": ends_in_slash,
+        # "theory": ""}
     ],
 
 
@@ -1736,18 +1737,19 @@ steno_chords_and_their_meanings = {
         # silent o
         # th
         # SOTH -> soothe
-        #{"chord": "O",
-        # "description": "long u",
-        # "spelling": "o",
-        # "pronunciation": vowel_category["AOU"],
-        # "ambiguity": 1,
-        # "orthoscore": 1, #move,
-        # "what must come before": ends_in__,
-        # "theory": ""},
+        # Should be fixed with negative lookahead/behinds
+        {"chord": "O",
+         "description": "long u",
+         "spelling": "o",
+         "pronunciation": vowel_category["AOU"],
+         "ambiguity": 1,
+         "orthoscore": 1, #move,
+         "what must come before": ends_in__,
+         "theory": ""},
 
         {"chord": "O",
          "description": "short o",
-         "spelling": "a",
+         "spelling": "a", #want
          "pronunciation": vowel_category["O"],
          "ambiguity": 1,
          "orthoscore": -1, #yacht
@@ -2048,14 +2050,14 @@ steno_chords_and_their_meanings = {
          "what must come before": ends_in__,
          "theory": ""},
 
-         {"chord": "EU",
-         "description": "suffix -y", #assembly
-         "spelling": "(y|ie?)",
-         "pronunciation": " suffix  iy ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": ends_in__,
-         "theory": ""},
+        #{"chord": "EU",
+        # "description": "suffix -y", #assembly
+        # "spelling": "(y|ie?)",
+        # "pronunciation": " suffix  iy ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": ends_in__,
+        # "theory": ""},
     ],
 
 
@@ -2086,6 +2088,15 @@ steno_chords_and_their_meanings = {
          "orthoscore": 0,
          "what must come before": ends_in__,
          "theory": ""},
+
+        {"chord": "U",
+         "description": "short u",
+         "spelling": "o", #nothing, front
+         "pronunciation": "uh",
+         "ambiguity": 2,
+         "orthoscore": 0,
+         "what must come before": ends_in__,
+         "theory": ""},
     ],
 
 
@@ -2112,19 +2123,19 @@ steno_chords_and_their_meanings = {
          "description": "suffix -s",
          "spelling": "s",
          "pronunciation": "( (suffix) ) (s|z|z/s) ",
-         "ambiguity": 1,
+         "ambiguity": 10,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "-1",
-         "description": "plural",  # actresses
-         "spelling": "es",
-         "pronunciation": " suffix  i7  (s|z) ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
+        #{"chord": "-1",
+        # "description": "plural",  # actresses
+        # "spelling": "es",
+        # "pronunciation": " suffix  i7  (s|z) ",
+        # "ambiguity": 10,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
 
         {"chord": "-1",
          "description": "whatever this is",
@@ -2152,6 +2163,52 @@ steno_chords_and_their_meanings = {
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
+
+        {"chord": "-1",
+         "description": "se",
+         "spelling": "se",  # actresses?"
+         "pronunciation": " (s|z) ",
+         "ambiguity": 0,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,  # A_to_t_no_g_end, #no idea, this just feels right. or maybe A_to_t_
+         "theory": ""},
+
+        {"chord": "-1",
+         "description": "ss",
+         "spelling": "ss",  # actresses?"
+         "pronunciation": " (s|z) ",
+         "ambiguity": 1,
+         "orthoscore": 0,
+         # cyclops
+         "what must come before": vowel_or_hyphen,  # A_to_t_no_g_end, #no idea, this just feels right. or maybe A_to_t_
+         "theory": ""},
+
+        {"chord": "-1",
+         "description": "c pronounced s",
+         "spelling": "s?ce?",
+         "pronunciation": " s ",
+         "ambiguity": 1,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,  # maybe I'm traumatised from ABGS/HRERPL/TER → accelerometer
+         "theory": ""},
+
+        {"chord": "-1",
+         "description": "se maybe voiced",
+         "spelling": "ss?e",
+         "pronunciation": " z/s ",
+         "ambiguity": 2,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,  # no _ I think?
+         "theory": ""},
+
+        {"chord": "-1",
+         "description": "s pronounced z",
+         "spelling": "s[se]",
+         "pronunciation": " z ",
+         "ambiguity": 2,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,  # no _ I think?
+         "theory": ""},
     ],
 
 
@@ -2165,13 +2222,22 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "-1l",
-         "description": "suffix -ize",
-         "spelling": "ize?",
-         "pronunciation": " suffix  ae  z ",
-         "ambiguity": 4,
+        #{"chord": "-1l",
+        # "description": "suffix -ize",
+        # "spelling": "ize?",
+        # "pronunciation": " suffix  ae  z ",
+        # "ambiguity": 4,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
+
+        {"chord": "-1",
+         "description": "s pronounced z",
+         "spelling": "s[se]",
+         "pronunciation": " z ",
+         "ambiguity": 5,
          "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
+         "what must come before": vowel_or_hyphen,  # no _ I think?
          "theory": ""},
     ],
 
@@ -2191,7 +2257,7 @@ steno_chords_and_their_meanings = {
     "ay": [
         {"chord": "-1r",
          "description": "se",
-         "spelling": "se",  # actresses?"
+         "spelling": "se$",  # actresses?"
          "pronunciation": " (s|z) ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2199,7 +2265,7 @@ steno_chords_and_their_meanings = {
          "theory": ""},
 
         {"chord": "-1r",
-         "description": "ss",
+         "description": "ss$",
          "spelling": "ss",  # actresses?"
          "pronunciation": " (s|z) ",
          "ambiguity": 1,
@@ -2210,7 +2276,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1r",
          "description": "c pronounced s",
-         "spelling": "s?ce?",
+         "spelling": "s?ce?$",
          "pronunciation": " s ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2219,7 +2285,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1r",
          "description": "se maybe voiced",
-         "spelling": "ss?e",
+         "spelling": "ss?e$",
          "pronunciation": " z/s ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2228,7 +2294,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1r",
          "description": "s pronounced z",
-         "spelling": "s[se]",
+         "spelling": "s[se]$",
          "pronunciation": " z ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2238,20 +2304,11 @@ steno_chords_and_their_meanings = {
 
 
     "aY": [
-        {"chord": "-8R",
-         "description": "rse",
-         "spelling": "rr?ss?e?",
-         "pronunciation": " r  (s|z|s/z) ",
+        {"chord": "-8r",
+         "description": "r + plural",
+         "spelling": "rr?e?ss?",
+         "pronunciation": " r  suffix ( i7 )? (s|z) ",
          "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
-
-        {"chord": "-8R",
-         "description": "rce",
-         "spelling": "rr?cc?e?",
-         "pronunciation": " r  (s|z|s/z) ",
-         "ambiguity": 1,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
@@ -2305,15 +2362,15 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "-2",
-         "description": "suffix -ing",
-         "spelling": "ing",
-         "pronunciation": " suffix  i  ng ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,  # ← look at that lack of _ at the end
-         # okay the issue here is that maybe there's no issue
-         "theory": ""},
+        #{"chord": "-2",
+        # "description": "suffix -ing",
+        # "spelling": "ing",
+        # "pronunciation": " suffix  i  ng ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,  # ← look at that lack of _ at the end
+        # # okay the issue here is that maybe there's no issue
+        # "theory": ""},
     ],
 
 
@@ -2780,23 +2837,23 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,  # surely this should then work for "level"??
          "theory": ""},
 
-        {"chord": "-4",
-         "description": "suffix -al",
-         "spelling": "al",
-         "pronunciation": " suffix  l ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
+        #{"chord": "-4",
+        # "description": "suffix -al",
+        # "spelling": "al",
+        # "pronunciation": " suffix  l ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
 
-        {"chord": "-4",
-         "description": "suffix -l",  # antibacterial
-         "spelling": "l",
-         "pronunciation": " suffix  l ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
+        #{"chord": "-4",
+        # "description": "suffix -l",  # antibacterial
+        # "spelling": "l",
+        # "pronunciation": " suffix  l ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
 
          #{"chord": "-L",
          #"description": "silent -l after AU",  # antibacterial
@@ -2922,13 +2979,22 @@ steno_chords_and_their_meanings = {
          "theory": ""},
 
         {"chord": "-5",
-         "description": "suffix -ed",
-         "spelling": "e?d",
-         "pronunciation": " suffix ( i7 )? (d|t) ",
-         "ambiguity": 1,
+         "description": "t spelt d",
+         "spelling": "dd?e?",
+         "pronunciation": " t ",
+         "ambiguity": 3,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
-         "theory": ""}
+         "theory": ""},
+
+        #{"chord": "-5",
+        # "description": "suffix -ed",
+        # "spelling": "e?d",
+        # "pronunciation": " suffix ( i7 )? (d|t) ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""}
     ],
 
 
@@ -3095,23 +3161,23 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "-6L",
-         "description": "mb",
-         "spelling": "mm?bb?",
-         "pronunciation": " m  b ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
+        #{"chord": "-6L",
+        # "description": "mb",
+        # "spelling": "mm?bb?",
+        # "pronunciation": " m  b ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
 
-        {"chord": "-6L",
-         "description": "mb silent b",
-         "spelling": "mb",
-         "pronunciation": " m ",
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": "spelling"},
+        #{"chord": "-6L",
+        # "description": "mb silent b",
+        # "spelling": "mb",
+        # "pronunciation": " m ",
+        # "ambiguity": 0,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": "spelling"},
     ],
 
 
@@ -3176,14 +3242,14 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "-7", #variability
-         "description": "suffix ity",
-         "spelling": "ity",
-         "pronunciation": " suffix  @  t  iy ",
-         "ambiguity": 4, #ambiguity, versatility
-         "orthostore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": "Harri?"}
+        #{"chord": "-7", #variability
+        # "description": "suffix ity",
+        # "spelling": "ity",
+        # "pronunciation": " suffix  @  t  iy ",
+        # "ambiguity": 4, #ambiguity, versatility
+        # "orthostore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": "Harri?"}
     ],
 
 
@@ -3208,7 +3274,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7l",
          "description": "gh pronounced f",  # graph
-         "spelling": "p?ph",
+         "spelling": "g?gh",
          "pronunciation": " f ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -3227,14 +3293,14 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "7L",
-         "description": "suffix -th",
-         "spelling": "the?",
-         "pronunciation": " suffix  \[?(th|dh|dh/th)\]? ",
-         "ambiguity": 1,  # giving it a 1 for personal reasons lol
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
+        #{"chord": "7L",
+        # "description": "suffix -th",
+        # "spelling": "the?",
+        # "pronunciation": " suffix  \[?(th|dh|dh/th)\]? ",
+        # "ambiguity": 1,  # giving it a 1 for personal reasons lol
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": ""},
     ],
 
 
@@ -3371,11 +3437,20 @@ steno_chords_and_their_meanings = {
 
 
     "hy": [
-        {"chord": "-8r",
-         "description": "r + plural",
-         "spelling": "rr?e?ss?",
-         "pronunciation": " r  suffix ( i7 )? (s|z) ",
+        {"chord": "-8R",
+         "description": "rse",
+         "spelling": "rr?ss?e?",
+         "pronunciation": " r  (s|z|s/z) ",
          "ambiguity": 0,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,
+         "theory": ""},
+
+        {"chord": "-8R",
+         "description": "rce",
+         "spelling": "rr?cc?e?",
+         "pronunciation": " r  (s|z|s/z) ",
+         "ambiguity": 1,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
