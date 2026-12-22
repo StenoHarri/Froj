@@ -82,7 +82,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": " (root|compound|prefix|suffix) ",
          "ambiguity": 1,
          "orthoscore": 0,
-         "what must come before": chord,
+         "what must come before": initial_slash,
          "theory": ""},
 
         {"chord": "",
