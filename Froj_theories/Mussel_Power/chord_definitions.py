@@ -1137,6 +1137,15 @@ steno_chords_and_their_meanings = {
          "theory": "spelling"},
 
         {"chord": "8l",
+        "description": "short a2",
+        "spelling": "aa",
+        "pronunciation": vowel_category["short"],
+        "ambiguity": 0,
+        "orthoscore": 0,
+        "what must come before": ends_in_slash,
+        "theory": "spelling"},
+
+        {"chord": "8l",
          "description": "short vowel", #villain... but not against?
          "spelling": "ai",
          "pronunciation": vowel_category["short"],
