@@ -170,9 +170,18 @@ steno_chords_and_their_meanings = {
     "1l": [
         {"chord": "1l",
          "description": "w",
-         "spelling": "ww?",
+         "spelling": "w",
          "pronunciation": " (w|hw) ",
          "ambiguity": 0,
+         "orthoscore": 0,
+         "what must come before": ends_in_slash,
+         "theory": ""},
+
+        {"chord": "1l",
+         "description": "silent w",
+         "spelling": "w",
+         "pronunciation": "",
+         "ambiguity": 1,
          "orthoscore": 0,
          "what must come before": ends_in_slash,
          "theory": ""},
@@ -642,7 +651,7 @@ steno_chords_and_their_meanings = {
     "5l": [
         {"chord": "5l",
          "description": "g",
-         "spelling": "gg?h?", #ghost can be TKPWOEFT or TKPWHOEFT
+         "spelling": "gg?", #ghost can be TKPWOEFT or TKPWHOEFT
          "pronunciation": " g ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2538,18 +2547,25 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-
-
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "w",
-         "spelling": "ww?",
+         "spelling": "w",
          "pronunciation": " (w|hw) ",
          "ambiguity": 0,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "1l",
+        {"chord": "-2R",
+         "description": "silent w",
+         "spelling": "w",
+         "pronunciation": "",
+         "ambiguity": 1,
+         "orthoscore": 0,
+         "what must come before": ends_in_slash,
+         "theory": ""},
+
+        {"chord": "-2R",
          "description": "u pronounced w",
          "spelling": "u",
          "pronunciation": " w ",
@@ -2558,7 +2574,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "long u", #poplar / popular
          "spelling": "u",
          "pronunciation": " y  uu ",
@@ -2567,7 +2583,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "long u", #duet
          "spelling": "u",
          "pronunciation": " \[y\]  iu ",
@@ -2576,7 +2592,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": "Harri?"},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "w pronounced v",
          "spelling": "w",
          "pronunciation": " (v|v/w) ",
@@ -2585,7 +2601,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "OE vowel",
          "spelling": "o",
          "pronunciation": vowel_category["OE"],
@@ -2594,7 +2610,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": "Harri"},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "u",
          "spelling": "u",
          "pronunciation": " \(y uu/w\) ",
@@ -2603,7 +2619,7 @@ steno_chords_and_their_meanings = {
          "what must come before": vowel_or_hyphen,
          "theory": ""},
 
-        {"chord": "1l",
+        {"chord": "-2R",
          "description": "O",
          "spelling": "o",
          "pronunciation": vowel_category["short"],
