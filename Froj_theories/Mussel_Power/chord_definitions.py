@@ -1681,6 +1681,18 @@ steno_chords_and_their_meanings = {
     ],
 
 
+    "AEU3": [
+        {"chord": "AEU3",
+         "description": "long a, no conflict",
+         "spelling": "a(ye?|i)",
+         "pronunciation": vowel_category["AEU"],
+         "ambiguity": 0, # wave > waive
+         "orthoscore": 0,
+         "what must come before": ends_in__,
+         "theory": ""},
+    ],
+
+
     "AU": [
         {"chord": "AU",
          "description": "caught vowel",
