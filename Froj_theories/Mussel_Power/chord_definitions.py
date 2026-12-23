@@ -760,7 +760,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "sh sound",
-         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #sc like fascist
+         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #sc like fascist, abolition has tio (silent o)
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -769,7 +769,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia
+         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #caucasia abrasion
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2404,7 +2404,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia
+         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #caucasia, abrasion
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
