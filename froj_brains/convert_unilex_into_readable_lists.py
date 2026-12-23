@@ -69,12 +69,27 @@ pronunciation_pattern = re.compile(r"""
                                    """, re.X)
 
 
-def make_target_pronunciation_into_string(target_list):
-    string=" starting__"
-    for morpheme in target_list:
-        #print(morpheme[1][0]) would print stuff like root root root root
-        string+=' '+morpheme[1][0] + "  " + "  ".join(morpheme[0]) + " "
-    return string.replace('_ ','')
+def make_target_pronunciation_into_string(target_list, make_target_pronunciation_into_string):
+    if not make_target_pronunciation_into_string:
+        string=" starting__"
+        for morpheme in target_list:
+            #print(morpheme[1][0]) would print stuff like root root root root
+            string+=' '+morpheme[1][0] + "  " + "  ".join(morpheme[0]) + " "
+        return string.replace('_ ','')
+    
+    else:
+        # Overfitting here I know, but I don't anticipate a stress-sensitive
+        # froj-generated theory, that doesn't also use Mussel Power logic.
+        #If it cares about stress, shove all the suffix boundaries to the start
+        # then just count them, to determine priority
+        # build > billed
+        string = ''
+        for morpheme in target_list:
+            #order doesn't matter, so if suffix is added last, it can go on front anyway
+            string = f' {morpheme[1][0]} {string} {"  ".join(morpheme[0])} '
+        return ' starting_root ' + string #Still gotta have this, it's the initial blank chord, I admit this is very poor practice
+
+
 
 
 

@@ -17,7 +17,7 @@ USE_MULTIPROCESSING = True  # True for normal runs, False for debugging
 def make_unilex_definition_into_dictionary_entry(unilex_definition, user_chords, order_map, valid_final_letter, make_boundaries_into_list, does_theory_pay_attention_to_stress_markers):
     word = full_entry_pattern.fullmatch(unilex_definition).groupdict()
 
-    word['pronunciation'] = make_target_pronunciation_into_string(make_boundaries_into_list(word['pronunciation'], does_theory_pay_attention_to_stress_markers))
+    word['pronunciation'] = make_target_pronunciation_into_string(make_boundaries_into_list(word['pronunciation'], does_theory_pay_attention_to_stress_markers), does_theory_pay_attention_to_stress_markers)
     word['word_boundaries'] = word["word"].split(":")[0]
     word['number of entries'] = 0
 
@@ -42,11 +42,6 @@ def make_unilex_definition_into_dictionary_entry(unilex_definition, user_chords,
     return word
 
 
-
-
-# for one at a time (not multiprocessing), uncomment the next two lines
-#for outline in outlines:
-#    results = make_unilex_definition_into_dictionary_entry(outline, steno_chords_and_their_meanings)
 
 def make_unilex_entry_helper(args):
     return make_unilex_definition_into_dictionary_entry(*args)
