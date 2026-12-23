@@ -778,7 +778,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "sh sound",
-         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #sc like fascist, abolition has tio (silent o)
+         "spelling": "((ss?|c|t|x)io?|ce|s?ch|sc|ss)", #sc like fascist, abolition has tio (silent o) admission
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
