@@ -2443,7 +2443,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "sh sound",
-         "spelling": "((s|t|x)i|c[ei]|s?ch|sc|ss)",
+         "spelling": "((s|t|x)io?|c[ei]|s?ch|sc|ss)",
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2460,23 +2460,23 @@ steno_chords_and_their_meanings = {
          "theory": ""},
 
         # conscious abstentious anxious?
-        {"chord": "-2l",
-         "description": "nsh sound",
-         "spelling": "n(sc|t|x)i",  # x for anxious
-         "pronunciation": " n  sh ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": "Harri"},
+        #{"chord": "-2l",
+        # "description": "nsh sound",
+        # "spelling": "n(sc|t|x)i",  # x for anxious
+        # "pronunciation": " n  sh ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": "Harri"},
 
-        {"chord": "-2l",
-         "description": "ngksh sound",
-         "spelling": "n(sc|t|x)i",  # xi for anxious,
-         "pronunciation": " ng ( k )? sh ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": "Harri"},
+        #{"chord": "-2l",
+        # "description": "ngksh sound",
+        # "spelling": "n(sc|t|x)i",  # xi for anxious,
+        # "pronunciation": " ng ( k )? sh ",
+        # "ambiguity": 1,
+        # "orthoscore": 0,
+        # "what must come before": vowel_or_hyphen,
+        # "theory": "Harri"},
     ],
 
 
