@@ -2834,6 +2834,18 @@ steno_chords_and_their_meanings = {
     ],
 
 
+    "cy/a": [
+        {"chord": "-3r/-1",
+         "description": "x",
+         "spelling": "x",
+         "pronunciation": " k  s ",
+         "ambiguity": 0,
+         "orthoscore": 0,
+         "what must come before": vowel_or_hyphen,
+         "theory": ""},
+    ],
+
+
     "cY": [
         {"chord": "-3R",
          "description": "ble",
