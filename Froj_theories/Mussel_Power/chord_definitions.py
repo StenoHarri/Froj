@@ -96,7 +96,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "",
          "description": "drop silent vowel",
-         "spelling": "(?<![aeiou])[aiuo](?![aeiou])",  # merciful, somethingcal, adoration (silent o)
+         "spelling": "(?<![aeiou])[aeiou](?![aeiou])",  # merciful, somethingcal, adoration (silent o)
          "pronunciation": "",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -694,7 +694,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5r",
          "description": "j sound",
-         "spelling": "(g|dj|di|dgg?e?)", #soldier
+         "spelling": "(g|dj|di|dgg?)", #soldier
          "pronunciation": " jh ",
          "ambiguity": 1, #jest>gest
          "orthoscore": 0,
@@ -703,7 +703,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5r",
          "description": "g pronounced zh",
-         "spelling": "(d?jj?e?|d?gg?e?)", #aubergine
+         "spelling": "(d?jj?|d?gg?)", #aubergine
          "pronunciation": " zh ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -712,7 +712,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5r",
          "description": "j pronounced zh", #bonjour
-         "spelling": "(d?jj?e?|d?gg?e?)",
+         "spelling": "(d?jj?|d?gg?)",
          "pronunciation": " zh ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -760,7 +760,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "sh sound",
-         "spelling": "((s|c|t|x)i|ce|s?che?|sc|ss)", #sc like fascist
+         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #sc like fascist
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -769,7 +769,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)i|ce|s?che?|sc|ss)", #caucasia
+         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -1004,7 +1004,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "7",
          "description": "c pronounced s or sy",  # the ce in pharmaceutical
-         "spelling": "cc?e?",
+         "spelling": "cc?",
          "pronunciation": " s  \[y\] ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -1600,7 +1600,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "AEU",
          "description": "long a",
-         "spelling": "ett?e?",
+         "spelling": "ett?",
          "pronunciation": vowel_category["AEU"] + "$",  # ←←← look!!!! how cool!!!!!!   \($w$)/
          "ambiguity": 1,
          "orthoscore": 0,
@@ -1693,7 +1693,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "AU",
          "description": "caught vowel",
-         "spelling": "awe?",
+         "spelling": "aw",
          "pronunciation": vowel_category["AU"],
          "ambiguity": 2,
          "orthoscore": 0,
@@ -1770,7 +1770,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "OE",
          "description": "long o",
-         "spelling": "owe?",
+         "spelling": "ow",
          "pronunciation": vowel_category["OE"],
          "ambiguity": 0,
          "orthoscore": -1,
@@ -2148,7 +2148,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1",
          "description": "s silent t",
-         "spelling": "ss?te?",
+         "spelling": "ss?t",
          "pronunciation": " s ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2185,7 +2185,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1",
          "description": "c pronounced s",
-         "spelling": "s?ce?",
+         "spelling": "s?c",
          "pronunciation": " s ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2215,7 +2215,7 @@ steno_chords_and_their_meanings = {
     "ax": [
         {"chord": "-1l",
          "description": "zz or ze",
-         "spelling": "zz?e?",
+         "spelling": "zz?",
          "pronunciation": "( z | t  s )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2276,8 +2276,8 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-1r",
          "description": "c pronounced s",
-         "spelling": "s?ce?$",
-         "pronunciation": " s ",
+         "spelling": "s?c",
+         "pronunciation": " s $",
          "ambiguity": 1,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,  # maybe I'm traumatised from ABGS/HRERPL/TER → accelerometer
@@ -2395,7 +2395,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "sh sound",
-         "spelling": "((s|t|x)i|c[ei]|s?che?|sc|ss)",
+         "spelling": "((s|t|x)i|c[ei]|s?ch|sc|ss)",
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2404,7 +2404,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)i|ce|s?che?|sc|ss)", #caucasia
+         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2504,7 +2504,7 @@ steno_chords_and_their_meanings = {
     "bY": [
         {"chord": "-2R",
          "description": "b",
-         "spelling": "bb?e?",
+         "spelling": "bb?",
          "pronunciation": " b ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2620,7 +2620,7 @@ steno_chords_and_their_meanings = {
     "cx": [
         {"chord": "-3l",
          "description": "g",
-         "spelling": "gg?e?",
+         "spelling": "gg?",
          "pronunciation": " g ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2668,7 +2668,7 @@ steno_chords_and_their_meanings = {
     "cX": [
         {"chord": "-3L",
          "description": "j",
-         "spelling": "d?je?",
+         "spelling": "d?j",
          "pronunciation": " jh ",
          "ambiguity": 1, #Why 1? not 0?
          "orthoscore": 0,
@@ -2677,7 +2677,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3L",
          "description": "g pronounced j",
-         "spelling": "d?gg?e?",
+         "spelling": "d?gg?",
          "pronunciation": " jh ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2686,7 +2686,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3L",
          "description": "zh sound",
-         "spelling": "(j|dj|d?gg?)e?",
+         "spelling": "(j|dj|d?gg?)",
          "pronunciation": " zh ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2707,7 +2707,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3r",
          "description": "ck",
-         "spelling": "cke?",
+         "spelling": "ck",
          "pronunciation": " k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2716,7 +2716,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3r",
          "description": "ch pronounced k",
-         "spelling": "che?",
+         "spelling": "ch",
          "pronunciation": " k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2725,7 +2725,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3r",
          "description": "ch pronounced x",
-         "spelling": "che?",
+         "spelling": "ch",
          "pronunciation": " x ",
          "ambiguity": 2, #lock/loch
          "orthoscore": 0,
@@ -2764,7 +2764,7 @@ steno_chords_and_their_meanings = {
     "cY": [
         {"chord": "-3R",
          "description": "ble",
-         "spelling": "bb?le?",
+         "spelling": "bb?l",
          "pronunciation": " b  l ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2773,7 +2773,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3R",
          "description": "ble pronounced bil",
-         "spelling": "ble?",
+         "spelling": "bl",
          "pronunciation": " b  i  l ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2821,7 +2821,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-4",
          "description": "el",
-         "spelling": "ell?e?",#I added the final ? cause it looked wrong without it?
+         "spelling": "ell?",#I added the final ? cause it looked wrong without it?
          "pronunciation": " l ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2830,7 +2830,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-4",
          "description": "al",
-         "spelling": "all?e?",
+         "spelling": "all?",
          "pronunciation": " @  l ",  # silent a is already a thing
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2890,7 +2890,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-4L",
          "description": "rch (conflicts with -nch)",
-         "spelling": "rr?che?",
+         "spelling": "rr?ch",
          "pronunciation": " r  ch ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2962,7 +2962,7 @@ steno_chords_and_their_meanings = {
     "e": [
         {"chord": "-5",
          "description": "d",
-         "spelling": "dd?e?",
+         "spelling": "dd?",
          "pronunciation": " d ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2971,7 +2971,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-5",
          "description": "d",
-         "spelling": "dd?e?",
+         "spelling": "dd?",
          "pronunciation": " d/t ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2980,7 +2980,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-5",
          "description": "t spelt d",
-         "spelling": "dd?e?",
+         "spelling": "dd?",
          "pronunciation": " t ",
          "ambiguity": 3,
          "orthoscore": 0,
@@ -3022,7 +3022,7 @@ steno_chords_and_their_meanings = {
     "eX": [
         {"chord": "-5L",
          "description": "rm",
-         "spelling": "rr?mm?e?",
+         "spelling": "rr?mm?",
          "pronunciation": " r  m ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3034,7 +3034,7 @@ steno_chords_and_their_meanings = {
     "ey": [
         {"chord": "-5r",
          "description": "m",
-         "spelling": "mm?e?",
+         "spelling": "mm?",
          "pronunciation": " m ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3079,7 +3079,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-5r",
          "description": "uhm sound",
-         "spelling": "m(b|m)?e?",
+         "spelling": "m(b|m)?",
          "pronunciation": " @  m ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -3103,7 +3103,7 @@ steno_chords_and_their_meanings = {
     "f": [
         {"chord": "-6",
          "description": "n",
-         "spelling": "nn?e?",
+         "spelling": "nn?",
          "pronunciation": " n ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3136,7 +3136,7 @@ steno_chords_and_their_meanings = {
     "fX": [
         {"chord": "-6L",
          "description": "ns",
-         "spelling": "nn?e?ss?e?",
+         "spelling": "nn?e?ss?",
          "pronunciation": " n  s ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3145,7 +3145,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-6L",
          "description": "ns",
-         "spelling": "nn?e?cc?e?",
+         "spelling": "nn?e?cc?",
          "pronunciation": " n  s ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3208,7 +3208,7 @@ steno_chords_and_their_meanings = {
     "g": [
         {"chord": "-7",
          "description": "t",
-         "spelling": "tt?e?",
+         "spelling": "tt?",
          "pronunciation": " t ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3226,7 +3226,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7",
          "description": "t pronounced sh",
-         "spelling": "tt?e?",
+         "spelling": "tt?",
          "pronunciation": " sh ",
          "ambiguity": 2,  # so it doesn't win against abtentious
          "orthoscore": 0,
@@ -3256,7 +3256,7 @@ steno_chords_and_their_meanings = {
     "gx": [
         {"chord": "-7l",
          "description": "f",
-         "spelling": "ff?e?",
+         "spelling": "ff?",
          "pronunciation": " f ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3286,7 +3286,7 @@ steno_chords_and_their_meanings = {
     "gX": [
         {"chord": "7L",
          "description": "th",
-         "spelling": "the?",
+         "spelling": "th",
          "pronunciation": " \[?(th|dh|dh/th)\]? ",
          "ambiguity": 1,  # giving it a 1 for personal reasons lol
          "orthoscore": 0,
@@ -3307,7 +3307,7 @@ steno_chords_and_their_meanings = {
     "gy": [
         {"chord": "-7r",
          "description": "v",
-         "spelling": "ve?",
+         "spelling": "v",
          "pronunciation": " v ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3316,7 +3316,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7r",
          "description": "rv",
-         "spelling": "rve?",
+         "spelling": "rv",
          "pronunciation": " r  v ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -3337,7 +3337,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7R",
          "description": "rck",
-         "spelling": "rr?cke?",
+         "spelling": "rr?ck",
          "pronunciation": " r  k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3346,7 +3346,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7R",
          "description": "rch pronounced k",
-         "spelling": "rr?che?",
+         "spelling": "rr?ch",
          "pronunciation": " r  k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3355,7 +3355,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7R",
          "description": "rch pronounced rx",
-         "spelling": "rr?che?",
+         "spelling": "rr?ch",
          "pronunciation": " r  x ",
          "ambiguity": 2, #lock/loch
          "orthoscore": 0,
@@ -3385,7 +3385,7 @@ steno_chords_and_their_meanings = {
     "h": [
         {"chord": "-8",
          "description": "r",
-         "spelling": "rr?e?",
+         "spelling": "rr?",
          "pronunciation": " r ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3397,7 +3397,7 @@ steno_chords_and_their_meanings = {
     "hx": [
         {"chord": "-8l",
          "description": "rt",
-         "spelling": "rr?tt?e?",
+         "spelling": "rr?tt?",
          "pronunciation": " r  t ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3406,7 +3406,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-8l",
          "description": "cket",
-         "spelling": "c[kc]ett?e?",
+         "spelling": "c[kc]ett?",
          "pronunciation": f' k ({vowel_category["short"]})? t ',
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3418,7 +3418,7 @@ steno_chords_and_their_meanings = {
     "hX": [
         {"chord": "-8L",
          "description": "rd",
-         "spelling": "rr?dd?e?",
+         "spelling": "rr?dd?",
          "pronunciation": " r  d ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3427,7 +3427,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-8L",
          "description": "rd",
-         "spelling": "rr?edd?e?",
+         "spelling": "rr?edd?",
          "pronunciation": " r ( i7 )? (d|t) ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -3439,7 +3439,7 @@ steno_chords_and_their_meanings = {
     "hy": [
         {"chord": "-8R",
          "description": "rse",
-         "spelling": "rr?ss?e?",
+         "spelling": "rr?ss?",
          "pronunciation": " r  (s|z|s/z) ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3448,7 +3448,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-8R",
          "description": "rce",
-         "spelling": "rr?cc?e?",
+         "spelling": "rr?cc?",
          "pronunciation": " r  (s|z|s/z) ",
          "ambiguity": 1,
          "orthoscore": 0,
