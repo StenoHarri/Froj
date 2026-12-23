@@ -2771,7 +2771,7 @@ steno_chords_and_their_meanings = {
     "cy": [
         {"chord": "-3r",
          "description": "k",
-         "spelling": "k(k|e)?",
+         "spelling": "kk?",
          "pronunciation": " k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -2816,7 +2816,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-3r",
          "description": "c pronounced k",  # do I make *BG? pick pic? $$$$
-         "spelling": "c(c|e)?",
+         "spelling": "cc?",
          "pronunciation": " k ",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -3413,7 +3413,7 @@ steno_chords_and_their_meanings = {
     "gY": [
         {"chord": "-7R",
          "description": "rk",
-         "spelling": "rr?k(k|e)?",
+         "spelling": "rr?kk?",
          "pronunciation": " r  k ",
          "ambiguity": 0,
          "orthoscore": 0,
@@ -3449,7 +3449,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-7R",
          "description": "rc pronounced rk",  # do I make *BG? pick pic? $$$$
-         "spelling": "rr?c(c|e)?",
+         "spelling": "rr?cc?",
          "pronunciation": " r  k ",
          "ambiguity": 1,
          "orthoscore": 0,
