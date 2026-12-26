@@ -2152,38 +2152,11 @@ steno_chords_and_their_meanings = {
         {"chord": "-1",
          "description": "solo s",
          "spelling": "s",
-         "pronunciation": " (s|z) ",
+         "pronunciation": " (s|z|s/z) ",
          "ambiguity": 0,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,
          "theory": ""},
-
-        {"chord": "-1",
-         "description": "solo s",
-         "spelling": "s",
-         "pronunciation": " s/z ",
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,
-         "theory": ""},
-
-        #{"chord": "-1",
-        # "description": "suffix -s",
-        # "spelling": "s",
-        # "pronunciation": "( (suffix) ) (s|z|z/s) ",
-        # "ambiguity": 10,
-        # "orthoscore": 0,
-        # "what must come before": vowel_or_hyphen,
-        # "theory": ""},
-
-        #{"chord": "-1",
-        # "description": "plural",  # actresses
-        # "spelling": "es",
-        # "pronunciation": " suffix  i7  (s|z) ",
-        # "ambiguity": 10,
-        # "orthoscore": 0,
-        # "what must come before": vowel_or_hyphen,
-        # "theory": ""},
 
         {"chord": "-1",
          "description": "whatever this is",
@@ -2303,50 +2276,22 @@ steno_chords_and_their_meanings = {
 
 
     "ay": [
-        {"chord": "-1r",
-         "description": "se",
-         "spelling": "se$",  # actresses?"
-         "pronunciation": " (s|z) ",
-         "ambiguity": 0,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,  # A_to_t_no_g_end, #no idea, this just feels right. or maybe A_to_t_
-         "theory": ""},
-
-        {"chord": "-1r",
-         "description": "ss$",
-         "spelling": "ss",  # actresses?"
-         "pronunciation": " (s|z) ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         # cyclops
-         "what must come before": vowel_or_hyphen,  # A_to_t_no_g_end, #no idea, this just feels right. or maybe A_to_t_
-         "theory": ""},
-
-        {"chord": "-1r",
+        {"chord": "-1r", # I want this to be prefered way to C
          "description": "c pronounced s",
          "spelling": "s?c",
-         "pronunciation": " s $",
-         "ambiguity": 1,
+         "pronunciation": " s ",
+         "ambiguity": 0,
          "orthoscore": 0,
          "what must come before": vowel_or_hyphen,  # maybe I'm traumatised from ABGS/HRERPL/TER → accelerometer
          "theory": ""},
 
         {"chord": "-1r",
-         "description": "se maybe voiced",
-         "spelling": "ss?e$",
-         "pronunciation": " z/s ",
-         "ambiguity": 1,
+         "description": "'s",
+         "spelling": "'s",
+         "pronunciation": " (s|z) ",
+         "ambiguity": -1, #to counteract the +1 from it being a suffix, and beat plurals
          "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,  # no _ I think?
-         "theory": ""},
-
-        {"chord": "-1r",
-         "description": "s pronounced z",
-         "spelling": "s[se]$",
-         "pronunciation": " z ",
-         "ambiguity": 1,
-         "orthoscore": 0,
-         "what must come before": vowel_or_hyphen,  # no _ I think?
+         "what must come before": vowel_or_hyphen,  # maybe I'm traumatised from ABGS/HRERPL/TER → accelerometer
          "theory": ""},
     ],
 
