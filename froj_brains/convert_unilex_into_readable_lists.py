@@ -84,9 +84,20 @@ def make_target_pronunciation_into_string(target_list, make_target_pronunciation
         # then just count them, to determine priority
         # build > billed
         string = ''
-        for morpheme in target_list:
+        for m, morpheme in enumerate(target_list):
+
+            # If the first syllable in the first morpheme doesn't have stressed, add fakestressed
+            if m == 0:
+                for ph, phoneme in enumerate(morpheme[0]):
+                    if phoneme == 'stressed':
+                        break
+                    if phoneme[0] in 'aeiou@':
+                        morpheme[0][ph] = 'fakestressed  ' + phoneme
+                        break
+
             #order doesn't matter, so if suffix is added last, it can go on front anyway
             string = f' {morpheme[1][0]} {string} {"  ".join(morpheme[0])} '
+
         return ' starting_root ' + string #Still gotta have this, it's the initial blank chord, I admit this is very poor practice
 
 

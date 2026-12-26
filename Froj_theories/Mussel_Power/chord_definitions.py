@@ -60,6 +60,15 @@ steno_chords_and_their_meanings = {
          "orthoscore": 0,
          "what must come before": initial_slash_or_initial,
          "theory": ""},
+
+        {"chord": "",
+         "description": "fake stress",
+         "spelling": "",
+         "pronunciation": " fakestressed ",
+         "ambiguity": 5,
+         "orthoscore": 0,
+         "what must come before": initial_slash_or_initial,
+         "theory": ""},
     ],
 
 
