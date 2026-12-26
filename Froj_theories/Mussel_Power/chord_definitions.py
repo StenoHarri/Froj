@@ -1587,7 +1587,7 @@ steno_chords_and_their_meanings = {
          "theory": "spelling"},
 
         {"chord": "AE",
-         "description": "long a",
+         "description": "long a, spelt ea",
          "spelling": "ea",
          "pronunciation": vowel_category["AEU"],
          "ambiguity": 1,
@@ -1603,6 +1603,15 @@ steno_chords_and_their_meanings = {
          "orthoscore": 0,
          "what must come before": ends_in__,
          "theory": "Lapwing?"},
+
+        {"chord": "AE",
+         "description": "long a, spelt ae",
+         "spelling": "ae", #aerosol
+         "pronunciation": vowel_category["AEU"],
+         "ambiguity": 1,
+         "orthoscore": 1,
+         "what must come before": ends_in__,
+         "theory": "spelling"},
     ],
 
 
@@ -1669,6 +1678,15 @@ steno_chords_and_their_meanings = {
          "orthoscore": -1,
          "what must come before": ends_in__,
          "theory": ""},
+
+        {"chord": "AEU",
+         "description": "long a, spelt ae",
+         "spelling": "ae", #aerosol
+         "pronunciation": vowel_category["AEU"],
+         "ambiguity": 1,
+         "orthoscore": 1,
+         "what must come before": ends_in__,
+         "theory": "spelling"},
 
         #{"chord": "AEU",
         # "description": "suffix long a",
