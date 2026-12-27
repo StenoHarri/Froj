@@ -103,7 +103,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "/",
          "description": "drop long vowel",
-         "spelling": "[aeiouy]+",
+         "spelling": "[aeiouyw]+", #outlawed
          "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
          "ambiguity": 3,
          "orthoscore": 0,
@@ -127,6 +127,15 @@ steno_chords_and_their_meanings = {
          "spelling": "",
          "pronunciation": " stressed ",
          "ambiguity": 5,
+         "orthoscore": 0,
+         "what must come before": chord,
+         "theory": ""},
+
+        {"chord": "",
+         "description": "",
+         "spelling": "",
+         "pronunciation": " fakestressed ",
+         "ambiguity": 0, #Don't actually need this since the real stress is dropped for 5 ambiguity
          "orthoscore": 0,
          "what must come before": chord,
          "theory": ""},
@@ -161,7 +170,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "",
          "description": "drop long vowel",
-         "spelling": "[aeiouy]",
+         "spelling": "[aeiouyw]+", #airhead, outlawed
          "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
          "ambiguity": 3,
          "orthoscore": 0,
@@ -205,7 +214,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
          "ambiguity": 3,
          "orthoscore": 0,
-         "what must come before": initial_slash_or_chord,
+         "what must come before": final,
          "theory": ""},
     ],
 
