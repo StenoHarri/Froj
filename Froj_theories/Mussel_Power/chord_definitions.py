@@ -176,6 +176,15 @@ steno_chords_and_their_meanings = {
          "orthoscore": 0,
          "what must come before": initial_slash,
          "theory": ""},
+
+        {"chord": "",
+         "description": "drop silent vowel", # Just e I think?
+         "spelling": "e$",  # merciful, somethingcal, adoration (silent o)
+         "pronunciation": "",
+         "ambiguity": 1, # bad > bade
+         "orthoscore": 0,
+         "what must come before": final,
+         "theory": ""},
     ],
 
 
