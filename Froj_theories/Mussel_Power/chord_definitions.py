@@ -65,7 +65,7 @@ steno_chords_and_their_meanings = {
          "description": "fake stress",
          "spelling": "",
          "pronunciation": " fakestressed ",
-         "ambiguity": 5,
+         "ambiguity": 5, #Don't actually need this since the real stress is dropped for 5 ambiguity
          "orthoscore": 0,
          "what must come before": initial_slash_or_initial,
          "theory": ""},
@@ -78,6 +78,34 @@ steno_chords_and_their_meanings = {
          "spelling": "",
          "pronunciation": "",
          "ambiguity": 1,
+         "orthoscore": 0,
+         "what must come before": initial,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop silent vowel",
+         "spelling": "[aeiou]+",  # merciful, somethingcal, adoration (silent o)
+         "pronunciation": "",
+         "ambiguity": 1,
+         "orthoscore": 0,
+         "what must come before": initial,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop short vowel",
+         "spelling": "[aeiouy]+",
+         # this may be a mistake adding the +, but my reasoning is ferrous, anxious, that `ou` is a short @
+         "pronunciation": vowel_category["short"],
+         "ambiguity": 2,
+         "orthoscore": 0,
+         "what must come before": initial,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop long vowel",
+         "spelling": "[aeiouy]+",
+         "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
+         "ambiguity": 3,
          "orthoscore": 0,
          "what must come before": initial,
          "theory": ""},
@@ -118,7 +146,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": "",
          "ambiguity": 1,
          "orthoscore": 0,
-         "what must come before": initial_slash_or_consonant, #kinda risky
+         "what must come before": initial_slash,
          "theory": ""},
 
         {"chord": "",
@@ -128,7 +156,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": vowel_category["short"],
          "ambiguity": 2,
          "orthoscore": 0,
-         "what must come before": initial_slash_or_chord,
+         "what must come before": initial_slash,
          "theory": ""},
 
         {"chord": "",
@@ -137,7 +165,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
          "ambiguity": 3,
          "orthoscore": 0,
-         "what must come before": initial_slash_or_chord,
+         "what must come before": initial_slash,
          "theory": ""},
     ],
 
@@ -150,6 +178,34 @@ steno_chords_and_their_meanings = {
          "ambiguity": 1,
          "orthoscore": 0,
          "what must come before": final,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop silent vowel",
+         "spelling": "[aeiou]+",  # merciful, somethingcal, adoration (silent o), fashion?
+         "pronunciation": "",
+         "ambiguity": 1,
+         "orthoscore": 0,
+         "what must come before": final,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop short vowel",
+         "spelling": "[aeiouy]+",
+         # this may be a mistake adding the +, but my reasoning is ferrous, anxious, that `ou` is a short @
+         "pronunciation": vowel_category["short"],
+         "ambiguity": 2,
+         "orthoscore": 0,
+         "what must come before": final,
+         "theory": ""},
+
+        {"chord": "/",
+         "description": "drop long vowel",
+         "spelling": "[aeiouy]+",
+         "pronunciation": f'({vowel_category["AOE"]}|{vowel_category["AOEU"]}|{vowel_category["AOU"]}|{vowel_category["AOU"]}|{vowel_category["AEU"]}|{vowel_category["AU"]}|{vowel_category["OE"]}|{vowel_category["OEU"]}|{vowel_category["OU"]}|{vowel_category["EU"]})',
+         "ambiguity": 3,
+         "orthoscore": 0,
+         "what must come before": initial_slash_or_chord,
          "theory": ""},
     ],
 
@@ -787,7 +843,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "sh sound",
-         "spelling": "((s(s|h)?|c|t|x)io?|ce|s?ch|sc|ss)", #sc like fascist, abolition has tio (silent o) admission
+         "spelling": "((s(s|h)?|c|t|x)i|ce|s?ch|sc|ss)", #sc like fascist, abolition has tio (silent o) admission
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -796,7 +852,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "5R",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #caucasia abrasion
+         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia abrasion
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2415,7 +2471,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "sh sound",
-         "spelling": "((s|t|x)io?|c[ei]|s?ch|sc|ss)",
+         "spelling": "((s|t|x)i|c[ei]|s?ch|sc|ss)",
          "pronunciation": "( sh | s  y )",
          "ambiguity": 1,
          "orthoscore": 0,
@@ -2424,7 +2480,7 @@ steno_chords_and_their_meanings = {
 
         {"chord": "-2l",
          "description": "zh sound",
-         "spelling": "((s|c|t|x)io?|ce|s?ch|sc|ss)", #caucasia, abrasion
+         "spelling": "((s|c|t|x)i|ce|s?ch|sc|ss)", #caucasia, abrasion
          "pronunciation": "( zh | z  y )",
          "ambiguity": 1,
          "orthoscore": 0,
