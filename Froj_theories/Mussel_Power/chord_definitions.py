@@ -123,12 +123,12 @@ steno_chords_and_their_meanings = {
          "theory": ""},
 
         {"chord": "",
-         "description": "stress",
+         "description": "drop stress",
          "spelling": "",
          "pronunciation": " stressed ",
          "ambiguity": 5,
          "orthoscore": 0,
-         "what must come before": chord,
+         "what must come before": initial_slash_or_chord,
          "theory": ""},
 
         {"chord": "",
@@ -137,7 +137,7 @@ steno_chords_and_their_meanings = {
          "pronunciation": " fakestressed ",
          "ambiguity": 0, #Don't actually need this since the real stress is dropped for 5 ambiguity
          "orthoscore": 0,
-         "what must come before": chord,
+         "what must come before": initial_slash_or_chord,
          "theory": ""},
         
         {"chord": "",
