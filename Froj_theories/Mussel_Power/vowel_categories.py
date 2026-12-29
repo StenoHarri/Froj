@@ -14,41 +14,41 @@ british_accent = {
     #`PREU/TEU` → "pretty"
     #`PWEU/SEU` → "busy"
     #merged bath/bath
-    "A": " \[?(a|ah|ao|oa|ar)\]? ",
-    "O": " \[?(au|o|oou)\]? ",  #some of these?@@r|or|our|our/or
-    "E": " \[?(e)\]? ",
-    "EU": " \[?(i|i/ae|iy)\]? ",
-    "U": " \[?(uh|ouw?1)\]? ",
+    "A": " \[?(a|ah|ao|oa|ar)\]? ", #intrusive y
+    "O": " \[?(au|o|oou)\]? ",  #intrusive w #some of these?@@r|or|our|our/or
+    "E": " \[?(e)\]? ", #intrusive y
+    "EU": " \[?(i|i/ae|iy)\]? ", #intrusive y
+    "U": " \[?(uh|ouw?1)\]? ", #intrusive w
     #interestingly enough, there are some vowels that aren't phonetic! Like "u", found in "book" and "bully"
 
 
-    "AOE": " \[?(aa/ei|ae/ii|e/ii|eir/ir|i/ii|ii|ii/ae|ii/e|ii/ee|ii/i|ii2|ir|iy/ee)\]? ",
+    "AOE": " \[?(aa/ei|ae/ii|e/ii|eir/ir|i/ii|ii|ii/ae|ii/e|ii/ee|ii/i|ii2|ir|iy/ee)\]? ",  #intrusive y
     "AOER": "none",
 
 
 
-    "AOEU": " \[?(ae|ae/i|ae/ii|aer|ai|ai/ei|ai/ii|ai1|i/ai|i/ae|ii/ae)\]? ",
+    "AOEU": " \[?(ae|ae/i|ae/ii|aer|ai|ai/ei|ai/ii|ai1|i/ai|i/ae|ii/ae)\]? ", #intrusive y
     "AOEUR": "none",
     # regarding ai1, some Americans say long i, some skip it, but (most?) British people say long i, so for consistency I'm using long i
 
 
-    "AOU": "( y )? (iu|iu3|u/ouw|ur|uu|uu/uu|\(u/uu\)) ",
+    "AOU": "( y )? (iu|iu3|u/ouw|ur|uu|uu/uu|\(u/uu\)) ", #intrusive w
     "AOUR": "none",
 
-    "AEU": " \[?(aa/ee|ee|ee/o|e/ei|ei|eir|eir1|ii/ee|iy/ee|e/ee|ee5/ee)\]? ",
+    "AEU": " \[?(aa/ee|ee|ee/o|e/ei|ei|eir|eir1|ii/ee|iy/ee|e/ee|ee5/ee)\]? ", #intrusive y
     "AEUR": "none",
     # ii/ee → beta 
 
     #water, NOT father!!!!!
     #For Brits AU is /ɔː/, not /ɑː/
-    "AU": " \[?(oo|o/oo|or|or/ur|our|ur)\]? ", #pour pure
+    "AU": " \[?(oo|o/oo|or|or/ur|our|ur)\]? ", #pour pure #intrusive r
     #not au for me: ao  was o/uh   because o/oo   cross au
 
-    "OE": " \[?(ou|ou/o|ou1|ouw)\]? ",
+    "OE": " \[?(ou|ou/o|ou1|ouw)\]? ", #intrusive w
 
-    "OEU": " oi ",
+    "OEU": " oi ", #intrusive y
 
-    "OU": " \[?(ow|owr)\]? ",
+    "OU": " \[?(ow|owr)\]? ", #intrusive w
     "OUR": "none",
 
     ############"EU": " \[?(iy)\]? ",
