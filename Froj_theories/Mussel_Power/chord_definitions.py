@@ -2044,10 +2044,10 @@ steno_chords_and_their_meanings = {
          "theory": ""},
 
         {"chord": "E",
-         "description": "short e",  # against
-         "spelling": "ai",
+         "description": "short e",  #many against
+         "spelling": "ai?",
          "pronunciation": vowel_category["E"],
-         "ambiguity": 0,
+         "ambiguity": 1,
          "orthoscore": -1,
          "what must come before": ends_in__,
          "theory": ""},
